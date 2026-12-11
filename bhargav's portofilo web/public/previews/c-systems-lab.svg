@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#d4d4d8" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">PROJECT.CCC // C SYSTEMS PROGRAMMING</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="1000" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">CORE C SYSTEMS &amp; DATA STRUCTURES</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Low-Level Memory, Pointers &amp; Structured CLI Tools</text>
+  <rect x="136" y="220" width="928" height="280" rx="14" fill="#050505" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="164" y="268" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="15">/* Foundational C Systems Implementation */</text>
+  <text x="164" y="310" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="15">typedef struct Node &#123; int val; struct Node *next; &#125; Node;</text>
+  <text x="164" y="352" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="15">void *buf = malloc(sizeof(Node) * capacity);</text>
+  <text x="164" y="394" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="15">gcc -Wall -Wextra -O2 main.c -o system_bin &amp;&amp; ./system_bin</text>
+  <text x="164" y="454" fill="#4ade80" font-family="JetBrains Mono, monospace" font-size="14">[OK] Zero memory leaks • Deterministic execution</text>
+  
+  <rect x="136" y="536" width="109" height="32" rx="16" fill="#ffffff" stroke="#ffffff" stroke-opacity="0" stroke-width="0"/>
+  <text x="190.5" y="557" text-anchor="middle" fill="#000000" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">C99 / GCC</text>
+  
+  <rect x="256" y="536" width="91" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="301.5" y="557" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Systems</text>
+
+</svg>

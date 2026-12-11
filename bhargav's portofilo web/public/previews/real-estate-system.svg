@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#d4d4d8" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">REAL-ESTATE-PROJECT // JAVA 17 + MSSQL JDBC</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="480" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">JAVA 17 + MAVEN DAO LAYER</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Prepared Statements + Role Workflows</text>
+  <text x="130" y="238" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="15">Role: BUYER   -&gt; Search &amp; Book Inspection</text>
+  <text x="130" y="278" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="15">Role: SELLER  -&gt; Publish &amp; Price Property</text>
+  <text x="130" y="318" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="15">Role: ADMIN   -&gt; Verify &amp; Audit Listings</text>
+  <rect x="130" y="366" width="420" height="120" rx="12" fill="#050505" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="150" y="402" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="14">Security: PBKDF2-HMAC-SHA256</text>
+  <text x="150" y="434" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14">Per-user random salt • Zero SQLi</text>
+  
+  <rect x="130" y="530" width="91" height="32" rx="16" fill="#ffffff" stroke="#ffffff" stroke-opacity="0" stroke-width="0"/>
+  <text x="175.5" y="551" text-anchor="middle" fill="#000000" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Java 17</text>
+  
+  <rect x="240" y="530" width="84" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="282.0" y="551" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Maven</text>
+  
+  <rect x="342" y="530" width="145" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="414.5" y="551" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">MS SQL Server</text>
+
+  
+  <rect x="612" y="128" width="488" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="636" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">JDBC PROPERTY REGISTRY</text>
+  <text x="636" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Relational Persistence &amp; Viva Docs</text>
+  <text x="640" y="236" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">PROPERTY_ID | LOCATION      | STATUS</text>
+  <line x1="640" y1="252" x2="1064" y2="252" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="640" y="290" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">PROP-1042   | Skyline Tower | VERIFIED</text>
+  <text x="640" y="330" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="14">PROP-1089   | Green Park    | LISTED</text>
+  <text x="640" y="370" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="14">PROP-1103   | Bayview Villa | SOLD</text>
+
+</svg>

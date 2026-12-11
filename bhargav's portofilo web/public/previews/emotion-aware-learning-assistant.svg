@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#e4e4e7" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">EMOTION-AWARE-LEARNING // BILSTM + GEMINI AI</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="480" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">BILSTM EMOTION CLASSIFIER</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">NLP Tokenization + Keyword Boost</text>
+  <text x="130" y="232" fill="#e4e4e7" font-family="JetBrains Mono, monospace" font-size="14">CURIOUS</text>
+  <rect x="260" y="216" width="260" height="18" rx="9" fill="#18181b"/><rect x="260" y="216" width="218" height="18" rx="9" fill="#ffffff"/>
+  <text x="130" y="296" fill="#e4e4e7" font-family="JetBrains Mono, monospace" font-size="14">CONFUSED</text>
+  <rect x="260" y="280" width="260" height="18" rx="9" fill="#18181b"/><rect x="260" y="280" width="142" height="18" rx="9" fill="#a1a1aa"/>
+  <text x="130" y="360" fill="#e4e4e7" font-family="JetBrains Mono, monospace" font-size="14">CONFIDENT</text>
+  <rect x="260" y="344" width="260" height="18" rx="9" fill="#18181b"/><rect x="260" y="344" width="96" height="18" rx="9" fill="#71717a"/>
+  <text x="130" y="424" fill="#e4e4e7" font-family="JetBrains Mono, monospace" font-size="14">FRUSTRATED</text>
+  <rect x="260" y="408" width="260" height="18" rx="9" fill="#18181b"/><rect x="260" y="408" width="64" height="18" rx="9" fill="#52525b"/>
+  <text x="130" y="488" fill="#e4e4e7" font-family="JetBrains Mono, monospace" font-size="14">BORED</text>
+  <rect x="260" y="472" width="260" height="18" rx="9" fill="#18181b"/><rect x="260" y="472" width="38" height="18" rx="9" fill="#3f3f46"/>
+  <text x="130" y="566" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">TensorFlow BiLSTM • Mixed-State Detection</text>
+
+  
+  <rect x="612" y="128" width="488" height="240" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="636" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">GEMINI PERSONALIZED GUIDANCE</text>
+  <text x="636" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Context-Aware Study Strategy</text>
+  <rect x="636" y="214" width="440" height="126" rx="12" fill="#050505" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="656" y="248" fill="#ffffff" font-family="Inter, sans-serif" font-size="15">Detected State: Curious + Mildly Confused</text>
+  <text x="656" y="280" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="14">1. Break down dynamic programming recurrence</text>
+  <text x="656" y="308" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="14">2. Interactive 15m checkpoint + visual trace</text>
+
+  
+  <rect x="612" y="396" width="488" height="230" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="636" y="432" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">STREAMLIT ANALYTICS</text>
+  <text x="636" y="456" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">CSV Session Logging &amp; Trends</text>
+  <polyline points="644,600 720,572 800,582 880,545 960,536 1056,518" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  
+  <rect x="638" y="476" width="127" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="701.5" y="497" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Python 3.12</text>
+  
+  <rect x="758" y="476" width="118" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="817.0" y="497" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">TensorFlow</text>
+  
+  <rect x="882" y="476" width="118" height="32" rx="16" fill="#ffffff" stroke="#ffffff" stroke-opacity="0" stroke-width="0"/>
+  <text x="941.0" y="497" text-anchor="middle" fill="#000000" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Gemini API</text>
+
+</svg>

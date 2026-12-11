@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#e4e4e7" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#e4e4e7" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">PULSEOS // OS PROCESS TELEMETRY &amp; SCHEDULER</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="480" height="236" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">CPU CORE UTILIZATION</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">psutil Multi-Core Sampling</text>
+  <polyline points="128,318 176,274 224,292 272,226 320,254 368,204 416,248 464,196 512,232 552,212" fill="none" stroke="#ffffff" stroke-width="2.5"/>
+  <text x="128" y="340" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">8 Cores Active • Real-Time Telemetry</text>
+
+  
+  <rect x="608" y="128" width="492" height="236" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="632" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">WORKLOAD CLASSIFIER</text>
+  <text x="632" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">CPU-Bound vs I/O-Bound Heuristics</text>
+  <text x="632" y="234" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="15">PID 4821  python3 worker.py    [CPU-BOUND]</text>
+  <text x="632" y="270" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="15">PID 1904  postgres-wal-sync    [I/O-BOUND]</text>
+  <text x="632" y="306" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="15">PID 3102  streamlit-server     [INTERACTIVE]</text>
+
+  
+  <rect x="100" y="392" width="1000" height="234" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="428" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">SIGNAL CONTROL &amp; CLI INSPECTOR</text>
+  <text x="124" y="452" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Streamlit Dashboard + Rich Terminal CLI + CSV Export</text>
+  
+  <rect x="128" y="476" width="91" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="173.5" y="497" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">SIGTERM</text>
+  
+  <rect x="234" y="476" width="91" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="279.5" y="497" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">SIGKILL</text>
+  
+  <rect x="340" y="476" width="118" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="399.0" y="497" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">CSV Export</text>
+  
+  <rect x="466" y="476" width="145" height="32" rx="16" fill="#ffffff" stroke="#ffffff" stroke-opacity="0" stroke-width="0"/>
+  <text x="538.5" y="497" text-anchor="middle" fill="#000000" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Plotly Charts</text>
+  <text x="128" y="566" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="14">$ python3 process_manager.py --inspect --classify --export-csv</text>
+
+</svg>

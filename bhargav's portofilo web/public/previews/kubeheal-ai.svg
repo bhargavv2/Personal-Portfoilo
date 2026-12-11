@@ -1,0 +1,89 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#ffffff" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">KUBEHEAL-AI // GITOPS SELF-HEALING ENGINE</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="224" height="150" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">01. K3S WATCHER</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Event Stream &lt;5s</text>
+  <text x="124" y="232" fill="#f87171" font-family="JetBrains Mono, monospace" font-size="18" font-weight="600">OOMKilled (137)</text>
+  <path d="M 328 203 L 364 203" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="4 4"/>
+  
+  <rect x="368" y="128" width="232" height="150" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="392" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">02. REDACTOR</text>
+  <text x="392" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Entropy &amp; PII Mask</text>
+  <text x="392" y="232" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="16">SECRET=[MASKED]</text>
+  <path d="M 604 203 L 640 203" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="4 4"/>
+  
+  <rect x="644" y="128" width="232" height="150" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="668" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">03. BEDROCK RCA</text>
+  <text x="668" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Claude 3 Haiku</text>
+  <text x="668" y="232" fill="#e4e4e7" font-family="JetBrains Mono, monospace" font-size="16">32Mi -&gt; 256Mi</text>
+  <path d="M 880 203 L 916 203" stroke="#ffffff" stroke-opacity="0.4" stroke-width="2" stroke-dasharray="4 4"/>
+  
+  <rect x="920" y="128" width="180" height="150" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="944" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">04. ARGOCD</text>
+  <text x="944" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Auto-Sync PR</text>
+  <text x="944" y="232" fill="#4ade80" font-family="JetBrains Mono, monospace" font-size="16">SYNCED ~90s</text>
+
+  
+  <rect x="100" y="310" width="1000" height="316" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="346" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">6-LAYER AST GUARDRAIL &amp; DEFENSE PIPELINE</text>
+  <text x="124" y="370" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">Zero-Mutation Cluster RBAC | Max 2Gi Ceiling | 15m Cooldown</text>
+  <rect x="130" y="394" width="290" height="90" rx="14" fill="#050505" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="150" y="428" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="13">ALLOWED AST FIELDS</text>
+  <text x="150" y="458" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">resources.limits / probes / env</text>
+
+  <rect x="455" y="394" width="290" height="90" rx="14" fill="#050505" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="475" y="428" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="13">BLOCKED IMMUTABLES</text>
+  <text x="475" y="458" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">RBAC / secrets / securityCtx</text>
+
+  <rect x="780" y="394" width="290" height="90" rx="14" fill="#050505" stroke="#ffffff" stroke-opacity="0.1"/>
+  <text x="800" y="428" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="13">MTTR REDUCTION</text>
+  <text x="800" y="460" fill="#ffffff" font-family="Inter, sans-serif" font-size="24" font-weight="700">60m -&gt; 90s (-97%)</text>
+
+  
+  <rect x="130" y="524" width="100" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="180.0" y="545" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">Zero-SSH</text>
+  
+  <rect x="240" y="524" width="100" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="290.0" y="545" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">K3s Spot</text>
+  
+  <rect x="352" y="524" width="127" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="415.5" y="545" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">PyGithub PR</text>
+  
+  <rect x="488" y="524" width="145" height="32" rx="16" fill="#ffffff" stroke="#ffffff" stroke-opacity="0" stroke-width="0"/>
+  <text x="560.5" y="545" text-anchor="middle" fill="#000000" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">ArgoCD GitOps</text>
+
+</svg>

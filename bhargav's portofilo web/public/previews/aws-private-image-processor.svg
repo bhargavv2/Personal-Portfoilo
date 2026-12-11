@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#d4d4d8" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">AWS-PRIVATE-IMAGE-PROCESSOR // ZERO-TRUST VPC</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="620" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">VPC 10.0.0.0/16 — PRIVATE SUBNET ISOLATION</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">No Public IPv4 • 0 Inbound Rules • Zero NAT Cost</text>
+  <rect x="130" y="212" width="560" height="190" rx="16" fill="#050505" stroke="#ffffff" stroke-opacity="0.12" stroke-dasharray="6 4"/>
+  <text x="152" y="244" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">PRIVATE SUBNET (10.0.2.0/24)</text>
+  <rect x="152" y="266" width="248" height="110" rx="12" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="172" y="300" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">EC2 t3.micro (ASG 1/1)</text>
+  <text x="172" y="328" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="13">Systemd Python boto3 daemon</text>
+  <text x="172" y="352" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="12">Inbound Ports: NONE</text>
+
+  <rect x="432" y="266" width="236" height="110" rx="12" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14"/>
+  <text x="452" y="300" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">S3 GATEWAY ENDPOINT</text>
+  <text x="452" y="328" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="13">Private AWS backbone route</text>
+  <text x="452" y="352" fill="#4ade80" font-family="JetBrains Mono, monospace" font-size="12">NAT Cost: $0.00 / mo</text>
+
+  <rect x="130" y="428" width="560" height="168" rx="16" fill="#050505" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="152" y="464" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">TERRAFORM MODULAR ARCHITECTURE</text>
+  
+  <rect x="152" y="492" width="163" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="233.5" y="513" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">modules/network</text>
+  
+  <rect x="318" y="492" width="163" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="399.5" y="513" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">modules/storage</text>
+  
+  <rect x="484" y="492" width="163" height="32" rx="16" fill="#18181b" stroke="#ffffff" stroke-opacity="0.14" stroke-width="1"/>
+  <text x="565.5" y="513" text-anchor="middle" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="12" font-weight="600">modules/compute</text>
+  <text x="152" y="564" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">Auto-healing ASG recovery &lt; 60s via Launch Template + SSM</text>
+
+  
+  <rect x="748" y="128" width="352" height="236" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="772" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">S3 INGESTION PIPELINE</text>
+  <text x="772" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">SSE-S3 AES-256 Encrypted</text>
+  <text x="772" y="230" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="14">raw-bucket -&gt; compress/audit</text>
+  <text x="772" y="264" fill="#d4d4d8" font-family="JetBrains Mono, monospace" font-size="14">-&gt; processed-bucket (Glacier)</text>
+  <text x="772" y="298" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">30d Glacier • 90d Expiry</text>
+
+  
+  <rect x="748" y="390" width="352" height="236" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="772" y="426" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">FREE TIER COMPLIANCE</text>
+  <text x="772" y="450" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">100% Verified Budget</text>
+  <text x="772" y="492" fill="#ffffff" font-family="Inter, sans-serif" font-size="42" font-weight="700">$0.00 / mo</text>
+  <text x="772" y="534" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="13">SSM Session Manager Ready</text>
+
+</svg>

@@ -1,0 +1,360 @@
+export interface SkillCategory {
+  id: string;
+  title: string;
+  iconName: 'cloud' | 'brain' | 'server' | 'layout' | 'database' | 'terminal';
+  skills: string[];
+}
+
+export interface ExperienceItem {
+  period: string;
+  title: string;
+  organization: string;
+  subline: string;
+  summary: string;
+}
+
+export interface EducationItem {
+  period: string;
+  degree: string;
+  institution: string;
+  cgpa: string;
+  details: string;
+}
+
+export interface CertificationItem {
+  eyebrow: string;
+  title: string;
+  description: string;
+  credentialId?: string;
+  verifyUrl?: string;
+  certificateImage: string;
+  badgeImage?: string;
+  year: string;
+  featured?: boolean;
+  iconName: 'cloud' | 'sparkles' | 'code' | 'award';
+}
+
+export interface EngineeringPillar {
+  eyebrow: string;
+  title: string;
+  description: string;
+  year: string;
+  iconName: 'shield' | 'cpu' | 'layers';
+}
+
+export interface FeaturedHighlight {
+  slug: string;
+  projectSlug: string;
+  eyebrow: string;
+  title: string;
+  excerpt: string;
+  image: string;
+  githubUrl?: string;
+  tags: string[];
+}
+
+export const PROFILE = {
+  name: 'Bhargav Tanguturi',
+  handle: 'bhargavtanguturi',
+  monogram: 'BT',
+  location: 'Guntur, Andhra Pradesh, India',
+  eyebrow: 'AWS CERTIFIED SOLUTIONS ARCHITECT – ASSOCIATE',
+  tagline: 'Building Autonomous Cloud Systems, AI Agents & Full-Stack Software',
+  bio: 'CSE (Cloud Computing) student at SRM University-AP and AWS Certified Solutions Architect – Associate focused on Cloud Engineering, DevOps, and Applied Generative AI. Completed a Semester Abroad Program at INTI International University, Malaysia and the Meta Full Stack Developer Specialization.',
+  email: 'bhargavtanguturi2@gmail.com',
+  phone: '+91 9346591636',
+  languages: ['Telugu', 'English', 'Hindi'],
+  githubUrl: 'https://github.com/bhargavv2',
+  githubUsername: 'bhargavv2',
+  linkedinUrl: 'https://www.linkedin.com/in/bhargav-tanguturi-5b36b6240',
+  marqueeTech: [
+    'AWS Solutions Architect',
+    'Terraform',
+    'AWS',
+    'Google Cloud',
+    'Kubernetes',
+    'Docker',
+    'Python',
+    'Django',
+    'FastAPI',
+    'TypeScript',
+    'Next.js',
+    'React',
+    'PostgreSQL',
+    'Amazon Bedrock',
+    'ArgoCD',
+    'Java',
+    '8086 Assembly',
+  ],
+};
+
+export const EXPERIENCE_ITEMS: ExperienceItem[] = [
+  {
+    period: 'Jan — May 2026',
+    title: 'Semester Abroad Programme',
+    organization: 'INTI International University, Malaysia',
+    subline: 'CGPA: 8.3 • SRM University-AP Academic Exchange',
+    summary:
+      'Completed the international Semester Abroad & Student Mobility Programme in Malaysia with an 8.3 CGPA across computer science coursework and global collaboration.',
+  },
+  {
+    period: 'May — Jul 2026',
+    title: 'Google Cloud Generative AI Virtual Internship',
+    organization: 'SmartBridge × APSCHE × Google for Developers',
+    subline: '2-Month (120 Hours) Virtual Internship • ID: VIP-GENAI-2026-0576',
+    summary:
+      'Completed an intensive 120-hour virtual internship focused on Generative AI workflows on Google Cloud, prompt engineering, and applied LLM integration.',
+  },
+  {
+    period: 'Sep — Nov 2026',
+    title: 'AWS Certified Solutions Architect – Associate',
+    organization: 'Amazon Web Services (AWS)',
+    subline: 'Validation: dbcf53ed403d4cc3a1406edbe7e97fe6 • Valid Nov 2026 — Nov 2029',
+    summary:
+      'Completed intensive AWS architecture preparation from September to November 2026 and earned the AWS Certified Solutions Architect – Associate credential validating resilient, cost-optimized, zero-trust VPC, compute, IAM, and storage designs.',
+  },
+  {
+    period: '2026',
+    title: 'Cloud & DevOps Engineering Projects',
+    organization: 'CostPilot • KubeHeal AI • AWS Private Image Pipeline',
+    subline: 'Terraform • AWS • Kubernetes (K3s) • ArgoCD • Bedrock',
+    summary:
+      'Built CostPilot (multi-region AWS cost scanner with 6 PostgreSQL tables, 16 routes, and 42 unit tests), KubeHeal AI (~90s Kubernetes GitOps healing), and a 25-resource Zero-SSH AWS private VPC pipeline (~60s recovery).',
+  },
+  {
+    period: 'Jun 2026',
+    title: 'Meta Full Stack Developer Certification',
+    organization: 'Meta × Coursera (10-Course Specialization)',
+    subline: 'Verify ID: DAKQR4MR5TOW • Front-End & Back-End',
+    summary:
+      'Completed Meta’s 10-course full-stack specialization covering HTML, CSS, JavaScript, Version Control, React Basics, Advanced React, Python, Back-End Databases, Django Web Framework, and APIs.',
+  },
+  {
+    period: '2025 — 2026',
+    title: 'AI, Full-Stack & Core Systems Projects',
+    organization: 'Emotion-Aware AI • MERN • FastAPI • Java 17 • OS & 8086',
+    subline: 'TensorFlow BiLSTM (86%) • React/Node • Java/SQL • 8086 Assembly & C',
+    summary:
+      'Shipped Emotion-Aware Learning Assistant (86% BiLSTM accuracy across 5 emotions + Gemini + 3-chart Streamlit UI), Smart Parking MERN + QR booking, TaskFlow FastAPI JWT/RBAC, PulseOS process classifier, Real Estate Java 17/MS SQL, 8086 CPU Simulator, EliteVideo DBMS, IPL Analyzer, and C Systems.',
+  },
+];
+
+export const EDUCATION_ITEMS: EducationItem[] = [
+  {
+    period: '2024 — 2028',
+    degree: 'B.Tech in Computer Science and Engineering (Cloud Computing)',
+    institution: 'SRM University-AP, Andhra Pradesh, India',
+    cgpa: 'CGPA: 8.0',
+    details:
+      'Specializing in Cloud Computing with focus on AWS Architecture, DevOps, Operating Systems, Computer Architecture, DBMS, and Advanced DSA.',
+  },
+  {
+    period: 'Jan — May 2026',
+    degree: 'Semester Abroad & Student Mobility Programme',
+    institution: 'INTI International University, Malaysia',
+    cgpa: 'CGPA: 8.3',
+    details:
+      'Completed international semester abroad coursework in Malaysia; Student Mobility Programme certified by Pro Vice-Chancellor Prof. Dr. Goh Khang Wen.',
+  },
+];
+
+export const CERTIFICATIONS: CertificationItem[] = [
+  {
+    eyebrow: 'AMAZON WEB SERVICES (AWS) • CREDLY VERIFIED',
+    title: 'AWS Certified Solutions Architect – Associate',
+    description:
+      'Validated expertise in designing resilient, high-performing, cost-optimized, and zero-trust distributed architectures across AWS compute, networking, VPC, IAM, and storage services.',
+    credentialId: 'dbcf53ed403d4cc3a1406edbe7e97fe6',
+    verifyUrl: 'https://aws.amazon.com/verification',
+    certificateImage: '/certs/aws-saa-cert.png',
+    badgeImage: '/aws-saa-badge.png',
+    year: 'Nov 2026 — Nov 2029',
+    featured: true,
+    iconName: 'cloud',
+  },
+  {
+    eyebrow: 'META × COURSERA (10 COURSES)',
+    title: 'Meta Full Stack Developer Specialization',
+    description:
+      'Completed all 10 courses covering HTML, CSS, JavaScript, Version Control, React Basics, Advanced React, Python, Back-End Databases, Django Web Framework, and APIs.',
+    credentialId: 'DAKQR4MR5TOW',
+    verifyUrl: 'https://coursera.org/verify/specialization/DAKQR4MR5TOW',
+    certificateImage: '/certs/meta-fullstack.png',
+    year: 'June 2026',
+    iconName: 'code',
+  },
+  {
+    eyebrow: 'SMARTBRIDGE × APSCHE × GOOGLE FOR DEVELOPERS',
+    title: 'SmartBridge Certified Generative AI (Google Cloud)',
+    description:
+      'Completed the 2-month (120 hours) Short-Term Virtual Internship Program on Google Cloud Generative AI organized by SmartBridge Educational Services in collaboration with APSCHE.',
+    credentialId: 'VIP-GENAI-2026-0576',
+    certificateImage: '/certs/smartbridge-genai.png',
+    year: 'July 2026',
+    iconName: 'sparkles',
+  },
+  {
+    eyebrow: 'INTI INTERNATIONAL UNIVERSITY, MALAYSIA',
+    title: 'Semester Abroad & Student Mobility Programme',
+    description:
+      'Awarded Certificate of Completion for the international Student Mobility Programme (12 January 2026 – 10 May 2026) in Malaysia.',
+    certificateImage: '/certs/inti-mobility.jpg',
+    year: 'April 2026',
+    iconName: 'award',
+  },
+];
+
+export const SKILL_CATEGORIES: SkillCategory[] = [
+  {
+    id: 'cloud-devops',
+    title: 'Cloud & DevOps',
+    iconName: 'cloud',
+    skills: [
+      'AWS Solutions Architect (SAA)',
+      'AWS (EC2, S3, VPC, IAM, RDS)',
+      'Terraform (IaC)',
+      'Google Cloud',
+      'Docker & Kubernetes (K3s)',
+      'ArgoCD GitOps & CI/CD',
+      'Linux & Bash',
+    ],
+  },
+  {
+    id: 'ai-ml',
+    title: 'AI & Machine Learning',
+    iconName: 'brain',
+    skills: [
+      'Generative AI (Bedrock / Gemini)',
+      'Google Cloud GenAI',
+      'Deep Learning & TensorFlow',
+      'BiLSTM & NLP Pipelines',
+      'AST Safety Guardrails',
+      'PII & Secret Redaction',
+    ],
+  },
+  {
+    id: 'backend',
+    title: 'Backend & APIs',
+    iconName: 'server',
+    skills: [
+      'Python 3.11+',
+      'Django Web Framework',
+      'FastAPI',
+      'Node.js & Express.js',
+      'Java 17 & Maven',
+      'JWT, RBAC & Boto3 SDK',
+    ],
+  },
+  {
+    id: 'frontend',
+    title: 'Frontend & Visualization',
+    iconName: 'layout',
+    skills: [
+      'Next.js 14',
+      'React.js',
+      'TypeScript',
+      'JavaScript (ES6+)',
+      'HTML5 & CSS3 / Tailwind',
+      'Streamlit, Plotly & Recharts',
+    ],
+  },
+  {
+    id: 'databases',
+    title: 'Databases & Data',
+    iconName: 'database',
+    skills: [
+      'PostgreSQL',
+      'RDBMS & SQL',
+      'MongoDB',
+      'Microsoft SQL Server',
+      'SQLite & SQLAlchemy ORM',
+      'Azure Data Studio',
+    ],
+  },
+  {
+    id: 'systems',
+    title: 'Systems & Core CS',
+    iconName: 'terminal',
+    skills: [
+      'Advanced DSA',
+      'C Language',
+      '8086 Assembly (NASM)',
+      'psutil Process Telemetry',
+      'Git & Version Control',
+      'Unit Testing & Static Analysis',
+    ],
+  },
+];
+
+export const ENGINEERING_PILLARS: EngineeringPillar[] = [
+  {
+    eyebrow: 'AUTONOMOUS INFRASTRUCTURE',
+    title: 'Deterministic Guardrails',
+    description:
+      'In both CostPilot and KubeHeal AI, LLMs only reason and explain while deterministic AST code validates every HCL or YAML edit before opening a PR.',
+    year: '2026',
+    iconName: 'shield',
+  },
+  {
+    eyebrow: 'CLOUD SECURITY & COST',
+    title: 'Zero-Trust & Free-Tier Craft',
+    description:
+      'Provisioned 25+ AWS resources in private VPCs using S3 Gateway Endpoints and SSM Session Manager — eliminating NAT fees and inbound SSH ports.',
+    year: '2026',
+    iconName: 'layers',
+  },
+  {
+    eyebrow: 'FULL-STACK TO SILICON',
+    title: 'End-to-End Engineering',
+    description:
+      'Spanning 8086 CPU instruction cycles and OS process schedulers up to Next.js/Django/MERN apps, FastAPI microservices, and multi-region cloud platforms.',
+    year: '2025–2026',
+    iconName: 'cpu',
+  },
+];
+
+export const FEATURED_HIGHLIGHTS: FeaturedHighlight[] = [
+  {
+    slug: 'costpilot-spotlight',
+    projectSlug: 'costpilot',
+    eyebrow: 'FINOPS & WELL-ARCHITECTED GITOPS',
+    title: 'CostPilot — Multi-Region AWS Cost & Redesign Platform',
+    excerpt:
+      'Scans EC2, EBS, EIP, NAT Gateway, and RDS across all AWS regions into a 6-table PostgreSQL store (16 routes, 42 unit tests) and proposes Bedrock/Gemini Well-Architected PRs.',
+    image: '/previews/costpilot.svg',
+    githubUrl: 'https://github.com/bhargavv2/CostPilot',
+    tags: ['Terraform', 'Kubernetes', 'Amazon Bedrock', 'Next.js'],
+  },
+  {
+    slug: 'kubeheal-spotlight',
+    projectSlug: 'kubeheal-ai',
+    eyebrow: 'AIOPS & GITOPS HEALING',
+    title: 'KubeHeal AI — Cutting Kubernetes MTTR by 97%',
+    excerpt:
+      'Event-driven K3s watcher that redacts secrets, runs Bedrock RCA on OOMKilled/CrashLoop crashes, enforces 6-layer AST field whitelists, and heals via ArgoCD.',
+    image: '/previews/kubeheal-ai.svg',
+    tags: ['K3s', 'ArgoCD', 'Amazon Bedrock', 'AST Guardrails'],
+  },
+  {
+    slug: 'aws-private-processor-spotlight',
+    projectSlug: 'aws-private-image-processor',
+    eyebrow: 'ZERO-SSH AWS VPC (25 RESOURCES)',
+    title: 'Zero-Trust AWS Image & Document Pipeline',
+    excerpt:
+      'Terraform-provisioned 25-resource private VPC architecture processing 11+ file formats with least-privilege IAM, S3 Gateway Endpoints, and ~60s ASG self-healing.',
+    image: '/previews/aws-private-image-processor.svg',
+    githubUrl: 'https://github.com/bhargavv2/Aws-Private-Image-Processor',
+    tags: ['Terraform', '25 AWS Resources', 'SSM', 'Python boto3'],
+  },
+  {
+    slug: 'emotion-learning-spotlight',
+    projectSlug: 'emotion-aware-learning-assistant',
+    eyebrow: 'DEEP LEARNING (86% ACCURACY) & GENAI',
+    title: 'Emotion-Aware Learning Assistant (BiLSTM + Gemini)',
+    excerpt:
+      'Contributed to a BiLSTM emotion classifier reaching 86% accuracy across 5 emotion classes, paired with a 3-chart Streamlit analytics UI and Gemini study guidance.',
+    image: '/previews/emotion-aware-learning-assistant.svg',
+    githubUrl: 'https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant',
+    tags: ['TensorFlow', '86% Accuracy', 'Google Gemini', 'Streamlit'],
+  },
+];

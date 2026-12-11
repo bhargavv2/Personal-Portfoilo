@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 750" width="1200" height="750" fill="none">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="28%" r="65%">
+      <stop offset="0%" stop-color="#d4d4d8" stop-opacity="0.18"/>
+      <stop offset="55%" stop-color="#18181b" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#050505" stop-opacity="1"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M 36 0 L 0 0 0 36" fill="none" stroke="#ffffff" stroke-opacity="0.045" stroke-width="1"/>
+    </pattern>
+    <linearGradient id="cardGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#18181b" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#09090b" stop-opacity="0.96"/>
+    </linearGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.24"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="750" fill="#060607"/>
+  <rect width="1200" height="750" fill="url(#grid)"/>
+  <rect width="1200" height="750" fill="url(#glow)"/>
+  <!-- Ambient orbs -->
+  <circle cx="960" cy="140" r="220" fill="#d4d4d8" fill-opacity="0.06"/>
+  <circle cx="220" cy="610" r="190" fill="#ffffff" fill-opacity="0.025"/>
+  <!-- Top Window Chrome -->
+  <rect x="64" y="48" width="1072" height="620" rx="26" fill="#09090b" fill-opacity="0.72" stroke="#ffffff" stroke-opacity="0.10" stroke-width="1.5"/>
+  <line x1="64" y1="98" x2="1136" y2="98" stroke="#ffffff" stroke-opacity="0.08"/>
+  <circle cx="100" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="122" cy="73" r="6" fill="#3f3f46"/>
+  <circle cx="144" cy="73" r="6" fill="#3f3f46"/>
+  <text x="176" y="78" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="14" letter-spacing="2">ELITEVIDEO DBMS // RELATIONAL SQL ARCHITECTURE</text>
+  <rect x="64" y="48" width="1072" height="1" fill="url(#shine)"/>
+  
+  
+  <rect x="100" y="128" width="1000" height="498" rx="18" fill="url(#cardGrad)" stroke="#ffffff" stroke-opacity="0.12"/>
+  <text x="124" y="164" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14" font-weight="600" letter-spacing="1.2">RELATIONAL SCHEMA &amp; ANALYTICAL QUERIES</text>
+  <text x="124" y="188" fill="#a1a1aa" font-family="Inter, sans-serif" font-size="15">3NF Schema • Joins • Late Fee &amp; Break-Even Analysis</text>
+  <rect x="140" y="220" width="210" height="120" rx="12" fill="#050505" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="162" y="254" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">MEMBERSHIP</text>
+  <text x="162" y="286" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="12">PK Mem_num • Balance</text>
+
+  <rect x="440" y="220" width="220" height="120" rx="12" fill="#050505" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="462" y="254" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">RENTAL / DETAIL</text>
+  <text x="462" y="286" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="12">FK Mem_num • DueDate</text>
+
+  <rect x="750" y="220" width="290" height="120" rx="12" fill="#050505" stroke="#ffffff" stroke-opacity="0.16"/>
+  <text x="772" y="254" fill="#ffffff" font-family="JetBrains Mono, monospace" font-size="14">VIDEO / MOVIE / PRICE</text>
+  <text x="772" y="286" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="12">Genre • Cost • RentFee</text>
+
+  <line x1="350" y1="280" x2="440" y2="280" stroke="#ffffff" stroke-opacity="0.35"/>
+  <line x1="660" y1="280" x2="750" y2="280" stroke="#ffffff" stroke-opacity="0.35"/>
+
+  <rect x="140" y="382" width="900" height="190" rx="12" fill="#050505" stroke="#ffffff" stroke-opacity="0.08"/>
+  <text x="166" y="424" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="14">SELECT m.Movie_title, (m.Movie_cost / p.Price_rentfee) AS BreakEven_Rentals</text>
+  <text x="166" y="458" fill="#a1a1aa" font-family="JetBrains Mono, monospace" font-size="14">FROM Movie m JOIN Price p ON m.Price_code = p.Price_code;</text>
+  <text x="166" y="502" fill="#71717a" font-family="JetBrains Mono, monospace" font-size="13">-- Overdue return tracking across Rental -&gt; DetailRental -&gt; Video -&gt; Movie</text>
+
+</svg>
