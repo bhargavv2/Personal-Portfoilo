@@ -206,83 +206,34 @@ export const CERTIFICATIONS: CertificationItem[] = [
 
 export const SKILL_CATEGORIES: SkillCategory[] = [
   {
-    id: 'cloud-devops',
-    title: 'Cloud & DevOps',
+    id: 'cloud-iac',
+    title: 'Cloud Computing & IaC',
     iconName: 'cloud',
-    skills: [
-      'AWS Solutions Architect (SAA)',
-      'AWS (EC2, S3, VPC, IAM, RDS)',
-      'Terraform (IaC)',
-      'Google Cloud',
-      'Docker & Kubernetes (K3s)',
-      'ArgoCD GitOps & CI/CD',
-      'Linux & Bash',
-    ],
+    skills: ['AWS', 'Terraform'],
+  },
+  {
+    id: 'devops-os',
+    title: 'DevOps & OS',
+    iconName: 'terminal',
+    skills: ['Docker', 'Kubernetes', 'Git', 'CI/CD', 'Linux', 'Bash'],
   },
   {
     id: 'ai-ml',
     title: 'AI & Machine Learning',
     iconName: 'brain',
-    skills: [
-      'Generative AI (Bedrock / Gemini)',
-      'Google Cloud GenAI',
-      'Deep Learning & TensorFlow',
-      'BiLSTM & NLP Pipelines',
-      'AST Safety Guardrails',
-      'PII & Secret Redaction',
-    ],
+    skills: ['Generative AI', 'NLP', 'Deep Learning', 'TensorFlow'],
   },
   {
-    id: 'backend',
-    title: 'Backend & APIs',
+    id: 'programming-web',
+    title: 'Programming & Web',
     iconName: 'server',
-    skills: [
-      'Python 3.11+',
-      'Django Web Framework',
-      'FastAPI',
-      'Node.js & Express.js',
-      'Java 17 & Maven',
-      'JWT, RBAC & Boto3 SDK',
-    ],
-  },
-  {
-    id: 'frontend',
-    title: 'Frontend & Visualization',
-    iconName: 'layout',
-    skills: [
-      'Next.js 14',
-      'React.js',
-      'TypeScript',
-      'JavaScript (ES6+)',
-      'HTML5 & CSS3 / Tailwind',
-      'Streamlit, Plotly & Recharts',
-    ],
+    skills: ['Python', 'Java', 'SQL', 'Next.js', 'Advanced DSA'],
   },
   {
     id: 'databases',
-    title: 'Databases & Data',
+    title: 'Databases',
     iconName: 'database',
-    skills: [
-      'PostgreSQL',
-      'RDBMS & SQL',
-      'MongoDB',
-      'Microsoft SQL Server',
-      'SQLite & SQLAlchemy ORM',
-      'Azure Data Studio',
-    ],
-  },
-  {
-    id: 'systems',
-    title: 'Systems & Core CS',
-    iconName: 'terminal',
-    skills: [
-      'Advanced DSA',
-      'C Language',
-      '8086 Assembly (NASM)',
-      'psutil Process Telemetry',
-      'Git & Version Control',
-      'Unit Testing & Static Analysis',
-    ],
+    skills: ['PostgreSQL', 'RDBMS'],
   },
 ];
 
@@ -321,7 +272,7 @@ export const FEATURED_HIGHLIGHTS: FeaturedHighlight[] = [
     title: 'CostPilot — Multi-Region AWS Cost & Redesign Platform',
     excerpt:
       'Scans EC2, EBS, EIP, NAT Gateway, and RDS across all AWS regions into a 6-table PostgreSQL store (16 routes, 42 unit tests) and proposes Bedrock/Gemini Well-Architected PRs.',
-    image: '/previews/costpilot.svg',
+    image: '/dashboards/costpilot-overview.png',
     githubUrl: 'https://github.com/bhargavv2/CostPilot',
     tags: ['Terraform', 'Kubernetes', 'Amazon Bedrock', 'Next.js'],
   },
@@ -332,7 +283,7 @@ export const FEATURED_HIGHLIGHTS: FeaturedHighlight[] = [
     title: 'KubeHeal AI — Cutting Kubernetes MTTR by 97%',
     excerpt:
       'Event-driven K3s watcher that redacts secrets, runs Bedrock RCA on OOMKilled/CrashLoop crashes, enforces 6-layer AST field whitelists, and heals via ArgoCD.',
-    image: '/previews/kubeheal-ai.svg',
+    image: '/dashboards/kubeheal-dashboard.png',
     tags: ['K3s', 'ArgoCD', 'Amazon Bedrock', 'AST Guardrails'],
   },
   {
@@ -353,7 +304,7 @@ export const FEATURED_HIGHLIGHTS: FeaturedHighlight[] = [
     title: 'Emotion-Aware Learning Assistant (BiLSTM + Gemini)',
     excerpt:
       'Contributed to a BiLSTM emotion classifier reaching 86% accuracy across 5 emotion classes, paired with a 3-chart Streamlit analytics UI and Gemini study guidance.',
-    image: '/previews/emotion-aware-learning-assistant.svg',
+    image: '/dashboards/emotion-3.png',
     githubUrl: 'https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant',
     tags: ['TensorFlow', '86% Accuracy', 'Google Gemini', 'Streamlit'],
   },

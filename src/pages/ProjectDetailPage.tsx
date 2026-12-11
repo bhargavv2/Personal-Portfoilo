@@ -1,11 +1,13 @@
+import { useState } from 'react';
 import { Link, useParams } from 'react-router-dom';
-import { ArrowLeft, FolderCode } from 'lucide-react';
+import { ArrowLeft, ArrowUpRight, FolderCode, Maximize2, X } from 'lucide-react';
 import { GitHubIcon } from '../components/Icons';
-import { PROJECTS } from '../data/projects';
+import { PROJECTS, type ProjectScreenshot } from '../data/projects';
 
 export function ProjectDetailPage() {
   const { slug } = useParams<{ slug: string }>();
   const project = PROJECTS.find((p) => p.slug === slug);
+  const [activeShot, setActiveShot] = useState<ProjectScreenshot | null>(null);
 
   if (!project) {
     return (
@@ -41,8 +43,8 @@ export function ProjectDetailPage() {
           <div className="rounded-[2rem] overflow-hidden border border-white/10 bg-zinc-950 aspect-[16/10]">
             <img
               src={project.previewImage}
-              alt={`${project.title} architecture diagram`}
-              className="w-full h-full object-cover"
+              alt={`${project.title} dashboard preview`}
+              className="w-full h-full object-cover object-top"
             />
           </div>
 
@@ -85,6 +87,18 @@ export function ProjectDetailPage() {
                   <span>{project.sourceLabel ?? 'Local Workspace Build'}</span>
                 </span>
               )}
+
+              {project.demoUrl && (
+                <a
+                  href={project.demoUrl}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full border border-white/20 bg-white/[0.04] hover:border-white/35 hover:bg-white/[0.09] px-6 py-3 text-sm font-semibold text-white transition-all"
+                >
+                  <span>Live Dashboard</span>
+                  <ArrowUpRight className="w-4 h-4" />
+                </a>
+              )}
             </div>
           </div>
         </div>
@@ -97,6 +111,11 @@ export function ProjectDetailPage() {
           <a href="#overview" className="hover:text-white transition-colors">
             Overview
           </a>
+          {project.dashboardGallery && project.dashboardGallery.length > 0 && (
+            <a href="#dashboards" className="hover:text-white transition-colors">
+              Dashboards
+            </a>
+          )}
           <a href="#tech-stack" className="hover:text-white transition-colors">
             Tech stack
           </a>
@@ -152,6 +171,50 @@ export function ProjectDetailPage() {
             </div>
           </div>
         </section>
+
+        {/* Dashboard Screenshots Gallery */}
+        {project.dashboardGallery && project.dashboardGallery.length > 0 && (
+          <section id="dashboards" className="py-14 border-t border-white/10">
+            <span className="font-mono text-xs font-semibold uppercase tracking-[0.2em] text-zinc-500">
+              UI &amp; TELEMETRY
+            </span>
+            <h2 className="mt-2 text-2xl sm:text-3xl font-bold tracking-tight text-white mb-8">
+              Dashboard Views
+            </h2>
+
+            <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+              {project.dashboardGallery.map((shot) => (
+                <article
+                  key={shot.image}
+                  className="group rounded-3xl border border-white/10 bg-zinc-950 overflow-hidden hover:border-white/25 transition-all"
+                >
+                  <button
+                    type="button"
+                    onClick={() => setActiveShot(shot)}
+                    aria-label={`Expand ${shot.title}`}
+                    className="relative w-full aspect-[16/10] bg-black overflow-hidden border-b border-white/10 block text-left"
+                  >
+                    <img
+                      src={shot.image}
+                      alt={shot.title}
+                      className="w-full h-full object-cover object-top group-hover:scale-[1.02] transition-transform duration-500"
+                    />
+                    <span className="absolute bottom-3 right-3 inline-flex items-center gap-1.5 rounded-full border border-white/20 bg-black/80 backdrop-blur-md px-3 py-1 font-mono text-[0.65rem] text-white">
+                      <Maximize2 className="w-3 h-3" />
+                      <span>Expand</span>
+                    </span>
+                  </button>
+                  <div className="p-6">
+                    <h3 className="text-lg font-bold text-white">{shot.title}</h3>
+                    <p className="mt-2 text-sm leading-6 text-zinc-400">
+                      {shot.caption}
+                    </p>
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+        )}
 
         {/* Tech Stack */}
         <section id="tech-stack" className="py-14 border-t border-white/10">
@@ -223,6 +286,40 @@ export function ProjectDetailPage() {
           </div>
         </section>
       </div>
+
+      {activeShot && (
+        <div
+          role="dialog"
+          aria-modal="true"
+          aria-label={activeShot.title}
+          onClick={() => setActiveShot(null)}
+          className="fixed inset-0 z-50 bg-black/90 backdrop-blur-md flex items-center justify-center p-4 sm:p-8"
+        >
+          <div
+            onClick={(e) => e.stopPropagation()}
+            className="relative max-w-5xl w-full rounded-2xl border border-white/15 bg-zinc-950 p-3 sm:p-4 shadow-2xl"
+          >
+            <div className="flex items-center justify-between gap-4 pb-3 px-1">
+              <p className="font-mono text-xs sm:text-sm text-zinc-200 truncate">
+                {activeShot.title}
+              </p>
+              <button
+                type="button"
+                onClick={() => setActiveShot(null)}
+                aria-label="Close dashboard preview"
+                className="p-2 rounded-full border border-white/10 bg-white/5 hover:bg-white/15 text-white transition-colors"
+              >
+                <X className="w-4 h-4" />
+              </button>
+            </div>
+            <img
+              src={activeShot.image}
+              alt={activeShot.title}
+              className="w-full max-h-[80vh] object-contain rounded-xl bg-black"
+            />
+          </div>
+        </div>
+      )}
     </main>
   );
 }

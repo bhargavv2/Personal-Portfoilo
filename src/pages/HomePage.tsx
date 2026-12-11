@@ -414,13 +414,19 @@ export function HomePage() {
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            {SKILL_CATEGORIES.map((category) => {
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-6 gap-6">
+            {SKILL_CATEGORIES.map((category, idx) => {
               const Icon = SKILL_ICONS[category.iconName];
+              const colSpan =
+                idx < 3
+                  ? 'lg:col-span-2'
+                  : idx === 3
+                    ? 'lg:col-span-3'
+                    : 'md:col-span-2 lg:col-span-3';
               return (
                 <div
                   key={category.id}
-                  className="p-6 rounded-3xl bg-zinc-900/20 border border-white/5 hover:border-white/10 hover:bg-zinc-900/40 transition-all"
+                  className={`${colSpan} p-6 rounded-3xl bg-zinc-900/20 border border-white/5 hover:border-white/10 hover:bg-zinc-900/40 transition-all`}
                 >
                   <div className="flex items-center gap-3 mb-5">
                     <div className="p-2.5 rounded-xl bg-white/5 text-white">

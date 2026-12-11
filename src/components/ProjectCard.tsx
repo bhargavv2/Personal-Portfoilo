@@ -85,6 +85,18 @@ export function ProjectCard({ project, variant = 'overlay' }: ProjectCardProps) 
                 <span>{project.sourceLabel ?? 'Local Build'}</span>
               </span>
             )}
+
+            {project.demoUrl && (
+              <a
+                href={project.demoUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="inline-flex items-center gap-1 text-xs font-mono text-zinc-300 hover:text-white px-2 py-1 transition-colors"
+              >
+                <span>Demo</span>
+                <ArrowUpRight className="w-3.5 h-3.5" />
+              </a>
+            )}
           </div>
         </div>
       </article>
@@ -151,6 +163,18 @@ export function ProjectCard({ project, variant = 'overlay' }: ProjectCardProps) 
               <FolderCode className="w-3.5 h-3.5" />
               <span>{project.sourceLabel ?? 'Local Build'}</span>
             </span>
+          )}
+
+          {project.demoUrl && (
+            <a
+              href={project.demoUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="inline-flex items-center gap-1 text-xs font-mono text-zinc-200 hover:text-white px-2 py-1 transition-colors"
+            >
+              <span>Demo</span>
+              <ArrowUpRight className="w-3.5 h-3.5" />
+            </a>
           )}
         </div>
       </div>

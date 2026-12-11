@@ -16,6 +16,12 @@ export interface ProjectTechGroup {
   items: string[];
 }
 
+export interface ProjectScreenshot {
+  title: string;
+  caption: string;
+  image: string;
+}
+
 export interface ProjectItem {
   slug: string;
   title: string;
@@ -27,8 +33,10 @@ export interface ProjectItem {
   featured: boolean;
   year: string;
   githubUrl?: string;
+  demoUrl?: string;
   sourceLabel?: string;
   previewImage: string;
+  dashboardGallery?: ProjectScreenshot[];
   badges: string[];
   highlights: ProjectHighlight[];
   problemStatement: string;
@@ -60,7 +68,22 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/CostPilot',
-    previewImage: '/previews/costpilot.svg',
+    demoUrl: 'https://cost-pilot-coral.vercel.app/',
+    previewImage: '/dashboards/costpilot-overview.png',
+    dashboardGallery: [
+      {
+        title: 'Cost Overview & Live Savings Telemetry',
+        caption:
+          'Tracks monthly spend reduction ($1,428.50), 14 flagged waste resources, open/merged remediation PRs, and Recharts savings breakdown.',
+        image: '/dashboards/costpilot-overview.png',
+      },
+      {
+        title: 'AWS Well-Architected & Trusted Advisor Redesign',
+        caption:
+          'Evaluates Cost, Performance, Reliability, and Security upgrades (-58.5% spend reduction, 96/100 Well-Architected Score) with Terraform PR generation.',
+        image: '/dashboards/costpilot-architecture.png',
+      },
+    ],
     badges: ['Terraform', 'Kubernetes', 'Amazon Bedrock', 'Next.js', 'PostgreSQL'],
     highlights: [
       {
@@ -117,7 +140,15 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
     year: '2026',
     sourceLabel: 'Local Build',
-    previewImage: '/previews/kubeheal-ai.svg',
+    previewImage: '/dashboards/kubeheal-dashboard.png',
+    dashboardGallery: [
+      {
+        title: 'KubeHeal AI — SRE Command Center',
+        caption:
+          'Real-time K8s watch timeline tracking OOMKilled, CrashLoopBackOff, and ImagePullBackOff incidents, 88s average MTTR, and ArgoCD GitOps sync status.',
+        image: '/dashboards/kubeheal-dashboard.png',
+      },
+    ],
     badges: ['Kubernetes K3s', 'ArgoCD', 'Amazon Bedrock', 'Terraform', 'Python'],
     highlights: [
       {
@@ -230,7 +261,27 @@ export const PROJECTS: ProjectItem[] = [
     featured: true,
     year: '2026',
     githubUrl: 'https://github.com/bhargavv2/Emotion-Aware-Learning-Assistant',
-    previewImage: '/previews/emotion-aware-learning-assistant.svg',
+    previewImage: '/dashboards/emotion-3.png',
+    dashboardGallery: [
+      {
+        title: 'Emotion Analytics Dashboard (3 Charts)',
+        caption:
+          'Interactive Streamlit & Plotly analytics tracking Emotion Distribution, Average Confidence by Emotion, and Academic Field breakdown.',
+        image: '/dashboards/emotion-3.png',
+      },
+      {
+        title: 'BiLSTM Emotion Analysis & Confidence Scores',
+        caption:
+          'Real-time 5-state emotion confidence distribution with mixed-emotion detection across Confused, Frustrated, Bored, Confident, and Curious.',
+        image: '/dashboards/emotion-2.png',
+      },
+      {
+        title: 'Learning Challenge Input & Academic Field UI',
+        caption:
+          'Streamlit student reflection interface feeding the BiLSTM classifier and Google Gemini personalized study coach.',
+        image: '/dashboards/emotion-1.png',
+      },
+    ],
     badges: ['Python', 'TensorFlow', 'BiLSTM (86%)', 'Gemini API', 'Streamlit'],
     highlights: [
       {
